@@ -1,24 +1,26 @@
 /* ==========================================================================
    SCHOLAR LIBRARY (مكتبة سكولار الأكاديمية) — DESIGN TOKENS
-   Royal Academic Navy & Sapphire Blue Luxury Color Architecture
-   Matched with the Brand Identity & Logo Gradient Tone
+   Royal Academic Navy, Porcelain Ivory & Noble Champagne Gold Architecture
+   Calibrated for Fluid Multi-Viewport Scaling, RTL/LTR Parity & WCAG AAA
    ========================================================================== */
 
 :root {
   /* --------------------------------------------------------------------------
-     1. PALETTE: PRESTIGIOUS ACADEMIC NAVY & NOBLE CHAMPAGNE GOLD ACCENT
-     Cohesive architectural grading without exaggerated neon glows
+     1. PALETTE: PRESTIGIOUS ACADEMIC NAVY & NOBLE CHAMPAGNE GOLD
      -------------------------------------------------------------------------- */
   --scholar-navy-solid-base: #0A1322; /* Executive midnight navy background */
   --scholar-navy-midnight: #060B14;   /* Deepest midnight vignette */
   --scholar-navy-deep: #0B1629;       /* Deep header/hero navy base */
   --scholar-navy-dark: #101E36;       /* Architectural dark surface */
+  --scholar-navy-card: #0E1B30;       /* Solid elevated dark card */
+  --scholar-navy-quote: #0A1526;      /* Solid hadith & dossier surface */
   --scholar-navy-main: #182C52;       /* Royal academic blue */
+  --scholar-sapphire-dark: #0A1426;   /* Deep sapphire transition base */
   --scholar-royal-blue: #1D3664;      /* Classic university royal blue */
   --scholar-sapphire-bright: #2B66CC; /* Restrained sapphire accent */
   --scholar-sapphire-light: #4A82DC;
   --scholar-sapphire-glow: transparent;
-  --scholar-navy-glow: rgba(11, 22, 41, 0.15);
+  --scholar-navy-glow: rgba(11, 22, 41, 0.16);
 
   /* Document Standards: Word & PDF Branded Tones */
   --scholar-word-blue: #2B579A;
@@ -29,39 +31,46 @@
   --scholar-pdf-red-glow: transparent;
 
   /* Clean Luxury Porcelain & Ice-Blue Surfaces */
-  --scholar-cream-bg: #F8FAFD;        /* Ultra-clean tinted porcelain page background */
-  --scholar-cream-surface: #EFF4FB;   /* Soft ice-blue tinted card background */
+  --scholar-cream-bg: #F8FAFD;        /* Ultra-clean tinted porcelain background */
+  --scholar-cream-surface: #EFF4FB;   /* Soft ice-blue tinted surface */
   --scholar-cream-card: #FFFFFF;      /* Crisp pure card surface */
   --scholar-cream-border: #D8E2F0;    /* Subtle academic border */
   --scholar-cream-border-subtle: rgba(22, 39, 70, 0.08);
 
   /* Primary Brand Accent: Noble Champagne Gold */
   --scholar-accent-gold: #C5A059;     /* Warm academic bookbinding gold */
+  --scholar-gold-accent: #C5A059;     /* Canonical alias */
   --scholar-accent-gold-light: #DFBA73;
-  --scholar-accent-gold-dark: #A07F37;
+  --scholar-accent-gold-dark: #9B7934;
   --scholar-accent-gold-surface: rgba(197, 160, 89, 0.12);
   --scholar-accent-gold-border: rgba(197, 160, 89, 0.35);
   --scholar-accent-gold-glow: transparent;
   --scholar-accent-amber: #B45309;
 
+  /* Semantic Status Accents */
+  --scholar-emerald: #10B981;
+  --scholar-emerald-soft: rgba(16, 185, 129, 0.14);
+  --scholar-whatsapp: #25D366;
+  --scholar-telegram: #229ED9;
+
   /* Typographic Ink Charcoal & High Contrast Values (WCAG AAA) */
   --scholar-text-charcoal: #0B132B;   /* Deepest ink for headings */
-  --scholar-text-body: #334155;       /* Slate navy for high legibility paragraphs */
-  --scholar-text-muted: #64748B;      /* Sophisticated secondary captions */
-  --scholar-text-ivory: #F8FAFC;      /* Pure crisp text on dark blue backgrounds */
+  --scholar-text-body: #334155;       /* Slate navy for high-legibility paragraphs */
+  --scholar-text-muted: #55657D;      /* Accessible secondary captions */
+  --scholar-text-ivory: #F8FAFC;      /* Pure crisp text on dark navy surfaces */
   --scholar-text-gold: #C5A059;
 
   /* --------------------------------------------------------------------------
-     2. TYPOGRAPHY STACKS & BOLD/THIN WEIGHT CONTRAST
+     2. TYPOGRAPHY STACKS & FLUID SCALES
      -------------------------------------------------------------------------- */
-  --scholar-font-serif-display: 'Cormorant Garamond', 'Amiri', Georgia, serif;
-  --scholar-font-serif-arabic: 'Amiri', 'Cairo', serif;
-  --scholar-font-editorial-heading: 'Playfair Display', 'Cairo', serif;
-  --scholar-font-sans-clean: 'Outfit', 'IBM Plex Sans Arabic', -apple-system, sans-serif;
-  --scholar-font-arabic-body: 'IBM Plex Sans Arabic', 'Cairo', sans-serif;
-  --scholar-font-display-modern: 'Alexandria', 'Cairo', sans-serif;
+  --scholar-font-serif-display: 'Playfair Display', 'Amiri', Georgia, serif;
+  --scholar-font-serif-arabic: 'Amiri', Georgia, serif;
+  --scholar-font-editorial-heading: 'Playfair Display', 'Alexandria', serif;
+  --scholar-font-sans-clean: 'Outfit', 'IBM Plex Sans Arabic', system-ui, -apple-system, sans-serif;
+  --scholar-font-arabic-body: 'IBM Plex Sans Arabic', 'Alexandria', system-ui, sans-serif;
+  --scholar-font-display-modern: 'Alexandria', 'IBM Plex Sans Arabic', system-ui, sans-serif;
 
-  /* Atmospheric Hero Tokens with Refined Grading */
+  /* Atmospheric Hero Tokens */
   --scholar-hero-bg-deep: #070D18;
   --scholar-hero-bg-surface: #0C172B;
   --scholar-hero-glow-sapphire: transparent;
@@ -73,47 +82,56 @@
   --scholar-weight-medium: 500;
   --scholar-weight-semibold: 600;
   --scholar-weight-bold: 700;
-  --scholar-weight-black: 900;
+  --scholar-weight-black: 800;
 
   /* Fluid Typography Steps */
-  --scholar-text-hero: clamp(2.4rem, 2.0rem + 3.2vw, 4.8rem);
-  --scholar-text-section-title: clamp(2.0rem, 1.6rem + 2.2vw, 3.4rem);
-  --scholar-text-card-title: clamp(1.15rem, 1.0rem + 0.5vw, 1.45rem);
-  --scholar-text-body-lg: clamp(1.05rem, 0.98rem + 0.25vw, 1.25rem);
-  --scholar-text-body: clamp(0.92rem, 0.88rem + 0.14vw, 1.05rem);
-  --scholar-text-caption: clamp(0.75rem, 0.72rem + 0.08vw, 0.86rem);
+  --scholar-text-hero: clamp(2.25rem, 1.7rem + 2.8vw, 4.35rem);
+  --scholar-text-section-title: clamp(1.85rem, 1.45rem + 2vw, 3.2rem);
+  --scholar-text-card-title: clamp(1.12rem, 1rem + 0.45vw, 1.4rem);
+  --scholar-text-body-lg: clamp(1rem, 0.95rem + 0.22vw, 1.18rem);
+  --scholar-text-body: clamp(0.92rem, 0.89rem + 0.12vw, 1.02rem);
+  --scholar-text-caption: clamp(0.76rem, 0.73rem + 0.08vw, 0.85rem);
 
   /* Optical Line Heights */
-  --scholar-leading-display: 1.15;
-  --scholar-leading-heading: 1.25;
-  --scholar-leading-body: 1.8;
+  --scholar-leading-display: 1.18;
+  --scholar-leading-heading: 1.3;
+  --scholar-leading-body: 1.82;
+
+  /* Layout, Safe Area & Scroll Offset Geometry */
+  --scholar-nav-offset: clamp(5.2rem, 7vh, 6.2rem);
+  --scholar-container-max: 1180px;
+  --scholar-container-wide: 1360px;
+  --scholar-safe-top: env(safe-area-inset-top, 0px);
+  --scholar-safe-bottom: env(safe-area-inset-bottom, 0px);
+  --scholar-safe-left: env(safe-area-inset-left, 0px);
+  --scholar-safe-right: env(safe-area-inset-right, 0px);
 
   /* Pill & Arch Geometry */
   --scholar-radius-pill: 9999px;
   --scholar-radius-card: 28px;
-  --scholar-radius-arch: clamp(40px, 7vw, 72px);
+  --scholar-radius-lg: 28px;
+  --scholar-radius-arch: clamp(36px, 6.5vw, 84px);
   --scholar-radius-sm: 12px;
   --scholar-radius-md: 18px;
 
   /* Physical Multi-Layered Shadows */
-  --scholar-shadow-pill: 0 10px 30px -5px rgba(10, 19, 37, 0.12), 0 4px 10px -2px rgba(10, 19, 37, 0.06);
+  --scholar-shadow-pill: 0 12px 34px -6px rgba(10, 19, 37, 0.14), 0 4px 12px -2px rgba(10, 19, 37, 0.06);
   --scholar-shadow-card: 0 16px 36px -8px rgba(15, 30, 54, 0.09), 0 4px 12px -2px rgba(15, 30, 54, 0.04);
-  --scholar-shadow-card-hover: 0 24px 50px -10px rgba(15, 30, 54, 0.18), 0 4px 14px -2px rgba(197, 160, 89, 0.16);
-  --scholar-shadow-arch: 0 -20px 40px -10px rgba(10, 19, 37, 0.20);
-  --scholar-shadow-glow-blue: none;
+  --scholar-shadow-card-hover: 0 24px 50px -10px rgba(15, 30, 54, 0.16), 0 4px 16px -2px rgba(197, 160, 89, 0.14);
+  --scholar-shadow-arch: 0 -20px 40px -10px rgba(10, 19, 37, 0.22);
+  --scholar-focus-ring: 0 0 0 3px rgba(43, 102, 204, 0.35), 0 0 0 1px rgba(197, 160, 89, 0.65);
 
   /* Infinite Marquee Configuration */
-  --scholar-marquee-speed: 26s;
-  --scholar-marquee-slow: 90s;
+  --scholar-marquee-speed: 30s;
 
   /* Tactile Springs & Physics Timing */
   --scholar-ease-spring: cubic-bezier(0.16, 1, 0.3, 1);
   --scholar-duration-fast: 180ms;
   --scholar-duration-normal: 300ms;
-  --scholar-duration-slow: 550ms;
+  --scholar-duration-slow: 520ms;
 
   /* --------------------------------------------------------------------------
-     3. BACKWARD COMPATIBILITY MAPPINGS
+     3. BACKWARD COMPATIBILITY ALIASES
      -------------------------------------------------------------------------- */
   --ink-cream-bg: var(--scholar-cream-bg);
   --ink-cream-surface: var(--scholar-cream-surface);
@@ -155,6 +173,7 @@
 
   --ink-radius-pill: var(--scholar-radius-pill);
   --ink-radius-card: var(--scholar-radius-card);
+  --ink-radius-lg: var(--scholar-radius-lg);
   --ink-radius-arch: var(--scholar-radius-arch);
   --ink-radius-sm: var(--scholar-radius-sm);
   --ink-radius-md: var(--scholar-radius-md);
