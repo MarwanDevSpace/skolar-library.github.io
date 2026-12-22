@@ -409,7 +409,7 @@
         btn_copy: 'نسخ نص الرسالة',
         btn_copied: 'تم النسخ بنجاح',
         btn_send_wa: 'تحويل مباشر عبر WhatsApp',
-        btn_send_tg: 'تحويل عبر Telegram (@MarwanAIDev)',
+        btn_send_tg: 'تحويل عبر Telegram (<bdi dir="ltr">@MarwanAIDev</bdi>)',
         order_notice: 'سيتم فتح المحادثة مباشرة مع مستشارك الأكاديمي مع رسالة منظمة بالبيانات أعلاه لمتابعة العمل فوراً.',
         toast_service_selected: 'تم تحديد الخدمة في بطاقة التحويل:',
         toast_copied: 'تم نسخ نص بطاقة التحويل بنجاح',
@@ -427,14 +427,28 @@
         faq_q4: 'ما هي نوعية الخدمات الأكاديمية المتاحة لديكم؟',
         faq_a4: 'نوفر إعداد وتنسيق رسائل الماجستير وبحوث البكالوريوس المكتوبة وفق دليل جامعتك، جمع وتوثيق المصادر والمراجع لكافة التخصصات بنظم التوثيق العالمية (APA / IEEE)، والترجمة الأكاديمية التخصصية للمستندات والأوراق العلمية، بالإضافة إلى التدقيق اللغوي وضبط الهوامش والفهارس.',
         faq_q5: 'كيف يتم التواصل والتعامل المالي في العراق؟',
-        faq_a5: 'التواصل فوري ومباشر عبر تليغرام (@MarwanAIDev) أو عبر WhatsApp. والتعاملات المالية متوفرة بأقساط مرحلية ميسرة عبر المحافظ الإلكترونية أو الحوالات المحلية، بما يلائم جميع الطلبة والباحثين في كافة المحافظات العراقية.',
+        faq_a5: 'التواصل فوري ومباشر عبر تليغرام (<bdi dir="ltr">@MarwanAIDev</bdi>) أو عبر WhatsApp. والتعاملات المالية متوفرة بأقساط مرحلية ميسرة عبر المحافظ الإلكترونية أو الحوالات المحلية، بما يلائم جميع الطلبة والباحثين في كافة المحافظات العراقية.',
         footer_brand_title_thin: 'مكتبة سكولار',
         footer_brand_title_bold: 'الأكاديمية',
         footer_brand_sub: 'Scholar Academic Library • دعم بحوث التخرج والدراسات العليا في العراق',
         footer_rights: '© 2026 مكتبة سكولار الأكاديمية (Scholar Academic Library). جميع الحقوق محفوظة لطلبة وباحثي الجامعات العراقية.',
         footer_compliance: 'التزام كامل بضوابط وتعليمات وزارة التعليم العالي والبحث العلمي',
         footer_wa: 'تواصل واتساب',
-        footer_tg: 'تليغرام: @MarwanAIDev'
+        footer_tg: 'تليغرام: <bdi dir="ltr">@MarwanAIDev</bdi>',
+        aria_header: 'شريط التنقل العلوي',
+        aria_nav: 'التنقل الرئيسي',
+        aria_brand: 'مكتبة سكولار الأكاديمية',
+        aria_trust: 'معايير الاعتماد الأكاديمي',
+        aria_stage: 'عرض ثلاثي الأبعاد تفاعلي لخدمات مكتبة سكولار الأكاديمية',
+        aria_dock: 'التحكم ببطاقات الخدمات ثلاثية الأبعاد',
+        aria_dots: 'اختيار الخدمة',
+        aria_dot_0: 'إعداد وتنسيق البحوث والرسائل',
+        aria_dot_1: 'جمع وتوثيق المصادر والمراجع',
+        aria_dot_2: 'الترجمة الأكاديمية المتخصصة',
+        aria_charter: 'ميثاق الأمانة والنزاهة الأكاديمية',
+        aria_marquee: 'شريط خدماتنا الأكاديمية المتحرك',
+        aria_chips: 'اختيار سريع للخدمة',
+        aria_floating: 'أزرار التواصل السريع'
       },
       en: {
         page_title: 'Scholar Academic Library | Manuscript Formatting, Scholarly Sources & Academic Translation',
@@ -566,7 +580,21 @@
         footer_rights: '© 2026 Scholar Academic Library. All rights reserved for Iraqi scholars and university students.',
         footer_compliance: 'Full compliance with institutional and higher education research standards',
         footer_wa: 'Contact via WhatsApp',
-        footer_tg: 'Telegram: @MarwanAIDev'
+        footer_tg: 'Telegram: @MarwanAIDev',
+        aria_header: 'Top Navigation Bar',
+        aria_nav: 'Main Navigation',
+        aria_brand: 'Scholar Academic Library Home',
+        aria_trust: 'Academic Standards',
+        aria_stage: 'Interactive 3D Stage of Scholar Academic Services',
+        aria_dock: '3D Service Showcase Controls',
+        aria_dots: 'Select Service Card',
+        aria_dot_0: 'Research & Thesis Layout',
+        aria_dot_1: 'Scholarly Sources Gathering',
+        aria_dot_2: 'Scientific & Academic Translation',
+        aria_charter: 'Academic Integrity Charter',
+        aria_marquee: 'Academic Services Showcase Ticker',
+        aria_chips: 'Quick Service Selection',
+        aria_floating: 'Quick Contact Actions'
       }
     },
 
@@ -655,11 +683,18 @@
         const key = el.getAttribute('data-i18n');
         const val = t[key];
         if (val === undefined) return;
-        if (val.includes('<span') || val.includes('<strong') || val.includes('<br>')) {
+        if (val.includes('<span') || val.includes('<strong') || val.includes('<bdi') || val.includes('<br>')) {
           el.innerHTML = val;
         } else {
           el.textContent = val;
         }
+      });
+
+      // Apply translations to all data-i18n-aria landmarks and controls
+      document.querySelectorAll('[data-i18n-aria]').forEach(el => {
+        const key = el.getAttribute('data-i18n-aria');
+        const val = t[key];
+        if (val) el.setAttribute('aria-label', val);
       });
 
       // Placeholders
@@ -674,16 +709,12 @@
         if (el && val) el.placeholder = val;
       });
 
-      // Dynamic ARIA labels
+      // Dynamic ARIA & tooltip labels
       const ariaMap = [
         ['floatBtnTelegram', isEn ? 'Telegram Chat @MarwanAIDev' : 'محادثة تليغرام @MarwanAIDev'],
         ['floatBtnWhatsapp', isEn ? 'WhatsApp Chat' : 'محادثة واتساب'],
         ['btnScrollTop', isEn ? 'Back to top' : 'العودة لأعلى الصفحة'],
-        ['btnMobileMenuToggle', isEn ? 'Menu' : 'القائمة'],
-        ['stagePrevBtn', t.stage_prev_aria],
-        ['stageNextBtn', t.stage_next_aria],
-        ['scholarHeroCanvas3D', isEn ? 'Interactive 3D Stage of Scholar Academic Services' : 'عرض ثلاثي الأبعاد تفاعلي لخدمات مكتبة سكولار الأكاديمية'],
-        ['scholarHeroCanvasWrap', isEn ? 'Interactive 3D Stage of Scholar Academic Services' : 'عرض ثلاثي الأبعاد تفاعلي لخدمات مكتبة سكولار الأكاديمية']
+        ['btnMobileMenuToggle', isEn ? 'Menu' : 'القائمة']
       ];
       ariaMap.forEach(([id, label]) => {
         const el = document.getElementById(id);
@@ -1902,7 +1933,7 @@
       document.querySelectorAll('.scholar-stage-dot[data-stage-index]').forEach(dot => {
         const match = parseInt(dot.dataset.stageIndex, 10) === this.activeIndex;
         dot.classList.toggle('is-active', match);
-        dot.setAttribute('aria-selected', match ? 'true' : 'false');
+        dot.setAttribute('aria-pressed', match ? 'true' : 'false');
       });
 
       const dispatchBtn = document.getElementById('stageDispatchBtn');

@@ -12,8 +12,9 @@
 
 html {
   scroll-behavior: smooth;
-  text-size-adjust: 100%;
   -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  overflow-x: hidden;
   overflow-x: clip;
   background-color: var(--scholar-navy-solid-base);
 }
@@ -26,9 +27,11 @@ body.ink-editorial-body {
   line-height: var(--scholar-leading-body);
   direction: inherit;
   text-align: start;
+  overflow-x: hidden;
   overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
   min-height: 100svh;
 }
 
@@ -111,6 +114,8 @@ html[dir="rtl"] .scholar-scroll-progress-bar {
 .ink-svg-xl { width: 32px; height: 32px; }
 .ink-svg-sm { width: 17px; height: 17px; stroke-width: 2; }
 .ink-svg-xs { width: 14px; height: 14px; stroke-width: 2.1; }
+.ink-svg-tg { color: var(--scholar-telegram); }
+.ink-svg-wa { color: var(--scholar-whatsapp); }
 
 /* --------------------------------------------------------------------------
    1. FIXED FLOATING PILL NAVBAR (SCROLL-AWARE + ROUTE SPY)
@@ -133,8 +138,8 @@ html[dir="rtl"] .scholar-scroll-progress-bar {
 .ink-pill-nav {
   pointer-events: auto;
   background: rgba(248, 250, 253, 0.92);
-  backdrop-filter: blur(22px);
   -webkit-backdrop-filter: blur(22px);
+  backdrop-filter: blur(22px);
   border: 1px solid rgba(29, 54, 100, 0.14);
   border-radius: var(--scholar-radius-pill);
   padding: 0.45rem 1.35rem;
@@ -310,8 +315,8 @@ html[dir="rtl"] .scholar-scroll-progress-bar {
   left: 0;
   right: 0;
   background: rgba(255, 255, 255, 0.97);
-  backdrop-filter: blur(26px);
   -webkit-backdrop-filter: blur(26px);
+  backdrop-filter: blur(26px);
   border: 1px solid rgba(29, 54, 100, 0.14);
   border-radius: 22px;
   padding: 1rem 1.1rem;
@@ -520,6 +525,7 @@ html[dir="rtl"] .scholar-scroll-progress-bar {
   background: rgba(255, 255, 255, 0.06);
   color: #F8FAFC;
   border: 1.5px solid rgba(255, 255, 255, 0.18);
+  -webkit-backdrop-filter: blur(12px);
   backdrop-filter: blur(12px);
   transition: transform var(--scholar-duration-fast) var(--scholar-ease-spring),
               background-color var(--scholar-duration-fast) ease,
@@ -704,8 +710,8 @@ html[dir="rtl"] .scholar-scroll-progress-bar {
   border-radius: var(--scholar-radius-pill);
   background: rgba(14, 27, 48, 0.72);
   border: 1px solid rgba(197, 160, 89, 0.24);
-  backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
 }
 
 .scholar-stage-nav-group {
@@ -988,17 +994,19 @@ html[dir="rtl"] .scholar-scroll-progress-bar {
   transform: scale(1.06);
 }
 
+.scholar-pillar-info h3,
 .scholar-pillar-info h4 {
   font-size: 1rem;
   font-weight: 700;
   color: #FFFFFF;
   margin-bottom: 0.4rem;
+  line-height: 1.45;
 }
 
 .scholar-pillar-info p {
   font-size: 0.87rem;
   line-height: 1.7;
-  color: #A8B8CE;
+  color: #B8C6DA;
   margin: 0;
 }
 
@@ -1007,7 +1015,7 @@ html[dir="rtl"] .scholar-scroll-progress-bar {
    -------------------------------------------------------------------------- */
 .ink-section-about {
   background: var(--scholar-cream-bg);
-  padding-block: clamp(4rem, 7.5vw, 7rem);
+  padding-block: clamp(3.5rem, 6.5vw, 5.75rem);
   position: relative;
 }
 
@@ -1026,7 +1034,7 @@ html[dir="rtl"] .scholar-scroll-progress-bar {
   text-align: center;
   max-width: 740px;
   margin-inline: auto;
-  margin-bottom: clamp(2.25rem, 4.5vw, 3.75rem);
+  margin-bottom: clamp(2.25rem, 4.5vw, 3.5rem);
 }
 
 .ink-editorial-title {
@@ -1057,14 +1065,15 @@ html[dir="rtl"] .scholar-scroll-progress-bar {
   width: 100%;
   overflow: hidden;
   padding-block: 1.25rem 2rem;
-  mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%);
   -webkit-mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%);
 }
 
 .scholar-marquee-track {
   display: flex;
   align-items: center;
   gap: 1.35rem;
+  padding-inline-end: 1.35rem;
   width: max-content;
   will-change: transform;
 }
@@ -1373,10 +1382,11 @@ html[dir="rtl"] .scholar-scroll-progress-bar {
 .scholar-about-statement-card::before {
   content: '';
   position: absolute;
-  top: 0;
-  inset-inline-start: 0;
-  width: 5px;
-  height: 100%;
+  top: 1.5rem;
+  bottom: 1.5rem;
+  inset-inline-start: 0.4rem;
+  width: 4px;
+  border-radius: var(--scholar-radius-pill);
   background: linear-gradient(180deg, var(--scholar-royal-blue) 0%, var(--scholar-accent-gold) 100%);
 }
 
@@ -1479,6 +1489,8 @@ html[dir="rtl"] .scholar-scroll-progress-bar {
   font-weight: 800;
   padding: 0.18rem 0.55rem;
   border-radius: 6px;
+  direction: ltr;
+  unicode-bidi: isolate;
 }
 
 .scholar-doc-badge-word .scholar-doc-badge-tag {
@@ -1514,7 +1526,7 @@ html[dir="rtl"] .scholar-scroll-progress-bar {
 .ink-editorial-footer {
   background: var(--scholar-navy-deep);
   color: rgba(248, 250, 252, 0.78);
-  padding-block: clamp(3.5rem, 6vw, 5rem) calc(2.5rem + var(--scholar-safe-bottom));
+  padding-block: clamp(3.5rem, 6vw, 5rem) calc(5.5rem + var(--scholar-safe-bottom));
 }
 
 .ink-footer-top {
