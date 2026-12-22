@@ -2,23 +2,41 @@
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-  <meta name="theme-color" content="#162746">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0A1322">
   <meta name="color-scheme" content="light">
 
   <title>مكتبة سكولار الأكاديمية | Scholar Academic Library — إعداد وتنسيق البحوث والرسائل المكتوبة وجمع المصادر والترجمة</title>
   <meta name="description" content="مكتبة سكولار الأكاديمية لإعداد وتنسيق بحوث تخرج البكالوريوس ورسائل الماجستير المكتوبة، جمع المصادر لجميع التخصصات، وترجمة المستندات والأبحاث بدقة عالية وسرعة تسليم وفق دليل الجامعات المعتمد.">
+  <link rel="canonical" href="https://marwandevspace.github.io/skolar-library.github.io/">
+  <link rel="icon" type="image/png" href="logo-ar.png">
 
-  <!-- Open Graph Meta -->
+  <!-- Open Graph & Twitter Meta -->
   <meta property="og:title" content="مكتبة سكولار الأكاديمية | Scholar Academic Library">
   <meta property="og:description" content="إعداد وتنسيق بحوث البكالوريوس ورسائل الماجستير المكتوبة، جمع المصادر لجميع التخصصات، وترجمة المستندات والأبحاث العلمية بدقة عالية وأمانة أكاديمية تامة.">
-  <meta property="og:image" content="logo-ar.png">
+  <meta property="og:image" content="https://marwandevspace.github.io/skolar-library.github.io/logo-ar.png">
+  <meta property="og:url" content="https://marwandevspace.github.io/skolar-library.github.io/">
   <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
 
-  <!-- Curated Luxury Google Fonts with Display Swap & Fallback Parity -->
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "مكتبة سكولار الأكاديمية | Scholar Academic Library",
+      "description": "إعداد وتنسيق بحوث البكالوريوس ورسائل الماجستير المكتوبة، جمع وتوثيق المصادر لجميع التخصصات، والترجمة الأكاديمية التخصصية وفق دليل الجامعات المعتمد.",
+      "url": "https://marwandevspace.github.io/skolar-library.github.io/",
+      "image": "https://marwandevspace.github.io/skolar-library.github.io/logo-ar.png",
+      "areaServed": "IQ",
+      "availableLanguage": ["Arabic", "English"]
+    }
+  </script>
+
+  <!-- Optimized Curated Google Fonts (Trimmed to Active Families & Weights) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800;900&family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Cairo:wght@400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,800;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;500;700;800&family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Outfit:wght@400;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 
   <!-- Stylesheets -->
   <link rel="stylesheet" href="css/scholar-tokens.css">
@@ -32,59 +50,34 @@
 </head>
 <body class="ink-editorial-body">
 
-  <!-- ====================================================================
-       SKELETON LOADING VIEW (شاشة تحميل أنيقة وشيمر سريع)
-       ==================================================================== -->
-  <div class="scholar-skeleton-overlay" id="scholarSkeleton" aria-hidden="true">
-    <div class="scholar-sk-header">
-      <div class="scholar-sk-shimmer scholar-sk-brand"></div>
-      <div class="scholar-sk-links-row">
-        <div class="scholar-sk-shimmer scholar-sk-link-pill"></div>
-        <div class="scholar-sk-shimmer scholar-sk-link-pill"></div>
-        <div class="scholar-sk-shimmer scholar-sk-link-pill"></div>
-        <div class="scholar-sk-shimmer scholar-sk-link-pill"></div>
-      </div>
-      <div class="scholar-sk-shimmer scholar-sk-nav-btn"></div>
-    </div>
-    <div class="scholar-sk-hero-wrap">
-      <div class="scholar-sk-shimmer scholar-sk-badge"></div>
-      <div class="scholar-sk-shimmer scholar-sk-title-line-1"></div>
-      <div class="scholar-sk-shimmer scholar-sk-title-line-2"></div>
-      <div class="scholar-sk-shimmer scholar-sk-hero-desc"></div>
-      <div class="scholar-sk-btn-row">
-        <div class="scholar-sk-shimmer scholar-sk-action-btn"></div>
-        <div class="scholar-sk-shimmer scholar-sk-action-btn"></div>
-      </div>
-    </div>
-    <div class="scholar-sk-marquee-preview">
-      <div class="scholar-sk-service-card scholar-sk-shimmer"></div>
-      <div class="scholar-sk-service-card scholar-sk-shimmer"></div>
-      <div class="scholar-sk-service-card scholar-sk-shimmer"></div>
-    </div>
+  <!-- Skip Link for Keyboard Accessibility -->
+  <a href="#main-content" class="scholar-skip-link" data-i18n="skip_content">تخطي إلى المحتوى الرئيسي</a>
+
+  <!-- Top Reading Progress Indicator -->
+  <div class="scholar-scroll-progress" aria-hidden="true">
+    <div class="scholar-scroll-progress-bar" id="scrollProgressBar"></div>
   </div>
 
   <!-- ====================================================================
-       1. FIXED FLOATING EXTENDED PILL NAVBAR (SINGLE LINE / ممدود وممتاز)
+       1. FIXED FLOATING PILL NAVBAR (SCROLL-AWARE & ROUTE-SPY ACTIVE)
        ==================================================================== -->
-  <header class="ink-pill-header" aria-label="شريط التنقل العلوي">
-    <nav class="ink-pill-nav">
-      <a href="#hero" class="ink-pill-brand" aria-label="مكتبة سكولار">
-        <img src="logo-ar.png" alt="شعار مكتبة سكولار" class="ink-logo-img" id="mainNavbarLogo">
+  <header class="ink-pill-header" id="mainHeader" aria-label="شريط التنقل العلوي">
+    <nav class="ink-pill-nav" aria-label="التنقل الرئيسي">
+      <a href="#hero" class="ink-pill-brand" data-route="hero" aria-label="مكتبة سكولار الأكاديمية">
+        <img src="logo-ar.png" alt="شعار مكتبة سكولار" width="988" height="650" loading="eager" decoding="async" class="ink-logo-img" id="mainNavbarLogo">
       </a>
 
-      <!-- Single-Line Stretched Navigation Links -->
-      <ul class="ink-pill-links">
-        <li><a href="#charter" class="ink-pill-link" data-i18n="nav_charter">ميثاق الأمانة</a></li>
-        <li><a href="#about" class="ink-pill-link" data-i18n="nav_about">من نحن</a></li>
-        <li><a href="#services" class="ink-pill-link" data-i18n="nav_services">خدماتنا</a></li>
-        <li><a href="#features" class="ink-pill-link" data-i18n="nav_guarantees">ضمانات العمل</a></li>
-        <li><a href="#order" class="ink-pill-link" data-i18n="nav_order">تحويل طلبك</a></li>
-        <li><a href="#faq" class="ink-pill-link" data-i18n="nav_faq">الأسئلة الشائعة</a></li>
+      <ul class="ink-pill-links" id="desktopNavLinks">
+        <li><a href="#charter" class="ink-pill-link" data-route="charter" data-i18n="nav_charter">ميثاق الأمانة</a></li>
+        <li><a href="#services" class="ink-pill-link" data-route="services" data-i18n="nav_services">خدماتنا</a></li>
+        <li><a href="#features" class="ink-pill-link" data-route="features" data-i18n="nav_guarantees">ضمانات العمل</a></li>
+        <li><a href="#about" class="ink-pill-link" data-route="about" data-i18n="nav_about">من نحن</a></li>
+        <li><a href="#order" class="ink-pill-link" data-route="order" data-i18n="nav_order">تحويل طلبك</a></li>
+        <li><a href="#faq" class="ink-pill-link" data-route="faq" data-i18n="nav_faq">الأسئلة الشائعة</a></li>
       </ul>
 
       <div class="ink-nav-actions">
-        <!-- Animated Planet / Globe Language Switcher -->
-        <button type="button" class="ink-globe-btn" id="btnLangToggle" title="تبديل اللغة إلى English" aria-label="Switch Language">
+        <button type="button" class="ink-globe-btn" id="btnLangToggle" title="التبديل إلى English" aria-label="Switch Language">
           <span class="ink-globe-wrapper">
             <svg class="ink-globe-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <circle cx="12" cy="12" r="10"></circle>
@@ -95,74 +88,84 @@
           <span class="ink-globe-code" id="langToggleCode">EN</span>
         </button>
 
-        <!-- Mobile Menu Toggle Button -->
-        <button type="button" class="ink-mobile-menu-btn" id="btnMobileMenuToggle" aria-label="القائمة" aria-expanded="false">
-          <svg class="ink-svg ink-svg-sm" viewBox="0 0 24 24"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+        <button type="button" class="ink-mobile-menu-btn" id="btnMobileMenuToggle" aria-label="القائمة" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg class="ink-svg ink-svg-sm" viewBox="0 0 24 24" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
         </button>
       </div>
     </nav>
 
     <!-- Mobile Drawer Menu -->
-    <div class="ink-mobile-drawer" id="mobileDrawer">
+    <div class="ink-mobile-drawer" id="mobileDrawer" aria-hidden="true">
       <ul class="ink-mobile-drawer-links">
-        <li><a href="#charter" class="ink-mobile-drawer-link" data-i18n="nav_charter">ميثاق الأمانة</a></li>
-        <li><a href="#about" class="ink-mobile-drawer-link" data-i18n="nav_about">من نحن</a></li>
-        <li><a href="#services" class="ink-mobile-drawer-link" data-i18n="nav_services">خدماتنا</a></li>
-        <li><a href="#features" class="ink-mobile-drawer-link" data-i18n="nav_guarantees">ضمانات العمل</a></li>
-        <li><a href="#order" class="ink-mobile-drawer-link" data-i18n="nav_order">تحويل طلبك</a></li>
-        <li><a href="#faq" class="ink-mobile-drawer-link" data-i18n="nav_faq">الأسئلة الشائعة</a></li>
+        <li><a href="#charter" class="ink-mobile-drawer-link" data-route="charter" data-i18n="nav_charter">ميثاق الأمانة</a></li>
+        <li><a href="#services" class="ink-mobile-drawer-link" data-route="services" data-i18n="nav_services">خدماتنا</a></li>
+        <li><a href="#features" class="ink-mobile-drawer-link" data-route="features" data-i18n="nav_guarantees">ضمانات العمل</a></li>
+        <li><a href="#about" class="ink-mobile-drawer-link" data-route="about" data-i18n="nav_about">من نحن</a></li>
+        <li><a href="#order" class="ink-mobile-drawer-link" data-route="order" data-i18n="nav_order">تحويل طلبك</a></li>
+        <li><a href="#faq" class="ink-mobile-drawer-link" data-route="faq" data-i18n="nav_faq">الأسئلة الشائعة</a></li>
       </ul>
-      <div style="padding-top: 0.5rem; border-top: 1px solid var(--ink-cream-border);">
-        <a href="#order" class="ink-btn-pill ink-btn-pill-green" style="width: 100%;">
+      <div class="ink-mobile-drawer-cta-wrap">
+        <a href="#order" class="ink-btn-pill ink-btn-pill-green" data-route="order">
           <span data-i18n="nav_cta">تحويل طلب سريع</span>
-          <svg class="ink-svg ink-svg-sm ink-svg-flip" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+          <svg class="ink-svg ink-svg-sm ink-svg-flip" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
         </a>
       </div>
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
     <!-- ====================================================================
-         2. HERO SECTION (ATMOSPHERIC DEEP SAPPHIRE WITH 3D IRAQI UNIVERSITIES)
+         2. HERO SECTION (ATMOSPHERIC ROYAL NAVY + ENHANCED 3D SERVICES STAGE)
          ==================================================================== -->
     <section class="ink-editorial-hero" id="hero">
-      <div class="scholar-hero-grid-pattern" aria-hidden="true"></div>
       <div class="ink-hero-overlay" aria-hidden="true"></div>
 
-      <!-- Asymmetric Editorial 2-Column Container -->
       <div class="scholar-hero-container">
-        <!-- 1. RIGHT COLUMN (in RTL): Right-Aligned Majestic Typography & CTAs -->
-        <div class="scholar-hero-text-col scholar-reveal-fast">
-          <!-- Grand Brand Title (Alexandria Modern Display) -->
+        <!-- Editorial Brand Column -->
+        <div class="scholar-hero-text-col">
           <h1 class="scholar-hero-main-title">
             <span class="scholar-title-line-1" data-i18n="hero_title_1">مكتبة سكولار</span>
             <span class="scholar-title-line-2" data-i18n="hero_title_2">الأكاديمية</span>
           </h1>
 
-          <!-- Editorial Paragraph (Right Aligned in RTL, High Legibility) -->
           <p class="scholar-hero-desc" data-i18n="hero_sub">
             فريق متخصص في إعداد وتنسيق بحوث تخرج البكالوريوس ورسائل الماجستير المكتوبة، جمع وتوثيق المصادر لجميع التخصصات، وترجمة المستندات والأبحاث العلمية بدقة عالية وسرعة تسليم متميزة وفق دليل الجامعات المعتمد مع متابعة مستمرة لكافة الملاحظات.
           </p>
 
-          <!-- Action Buttons Row (Right Aligned in RTL) -->
           <div class="scholar-hero-actions">
-            <a href="#order" class="scholar-hero-white-btn" id="heroBtnWhatsapp">
+            <a href="#order" class="scholar-hero-white-btn" id="heroBtnWhatsapp" data-route="order">
               <svg class="scholar-btn-wa-icon" viewBox="0 0 24 24" aria-hidden="true">
                 <path fill="#25D366" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.63C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.59 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67M9.07 7.03C8.89 7.04 8.7 7.05 8.53 7.06C8.32 7.07 8.09 7.15 7.91 7.34C7.68 7.58 7 8.24 7 9.58C7 10.92 7.98 12.21 8.11 12.39C8.25 12.56 10.05 15.34 12.8 16.53C13.46 16.81 13.97 16.98 14.37 17.11C15.03 17.32 15.63 17.29 16.1 17.22C16.63 17.14 17.73 16.55 17.96 15.91C18.19 15.27 18.19 14.73 18.12 14.61C18.05 14.5 17.88 14.43 17.62 14.3C17.36 14.17 16.06 13.53 15.82 13.44C15.58 13.36 15.41 13.31 15.23 13.57C15.06 13.83 14.57 14.43 14.42 14.6C14.27 14.77 14.12 14.8 13.86 14.67C13.6 14.54 12.76 14.26 11.77 13.38C11 12.69 10.48 11.84 10.35 11.62C10.22 11.4 10.34 11.28 10.47 11.15C10.59 11.03 10.73 10.85 10.87 10.69C11.01 10.53 11.05 10.41 11.14 10.23C11.23 10.05 11.19 9.9 11.12 9.77C11.05 9.64 10.53 8.35 10.31 7.82C10.1 7.3 9.89 7.38 9.73 7.37C9.58 7.36 9.4 7.36 9.23 7.36L9.07 7.03Z"/>
               </svg>
               <span data-i18n="hero_btn_order">تحويل طلبك مباشرة إلى واتساب</span>
               <svg class="ink-svg ink-svg-sm ink-svg-flip" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
             </a>
-            <a href="#about" class="scholar-hero-secondary-btn">
-              <span data-i18n="hero_btn_about">تعرف على فريقنا وضماناتنا</span>
+            <a href="#charter" class="scholar-hero-secondary-btn" data-route="charter">
+              <span data-i18n="hero_btn_about">ميثاق الأمانة وضماناتنا</span>
             </a>
+          </div>
+
+          <!-- Understated Academic Trust Strip -->
+          <div class="scholar-hero-trust-strip" aria-label="معايير الاعتماد الأكاديمي">
+            <span class="scholar-trust-item">
+              <svg class="ink-svg ink-svg-xs" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              <span data-i18n="trust_iraq">دليل الجامعات المعتمد</span>
+            </span>
+            <span class="scholar-trust-item">
+              <svg class="ink-svg ink-svg-xs" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              <span data-i18n="trust_docs">صيغتي Word و PDF معاً</span>
+            </span>
+            <span class="scholar-trust-item">
+              <svg class="ink-svg ink-svg-xs" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <span data-i18n="trust_speed">تسليم سريع ومتابعة مستمرة</span>
+            </span>
           </div>
         </div>
 
-        <!-- 2. LEFT COLUMN (in RTL): Interactive 3D Three.js Services Showcase Stage -->
+        <!-- Interactive 3D Three.js Services Stage Column -->
         <div class="scholar-hero-3d-col">
-          <div class="scholar-3d-canvas-wrap" id="scholarHeroCanvasWrap">
-            <!-- Architectural Skeleton Grid Placeholder -->
+          <div class="scholar-3d-canvas-wrap" id="scholarHeroCanvasWrap" tabindex="0" role="region" aria-label="عرض ثلاثي الأبعاد تفاعلي لخدمات مكتبة سكولار الأكاديمية">
+            <!-- Architectural Local Skeleton Grid Placeholder -->
             <div class="scholar-skeleton-grid" id="scholarHeroSkeleton" aria-hidden="true">
               <div class="scholar-sk-card scholar-sk-card-prev"></div>
               <div class="scholar-sk-card scholar-sk-card-main">
@@ -177,16 +180,37 @@
               <div class="scholar-sk-card scholar-sk-card-next"></div>
             </div>
 
-            <!-- 3D Three.js Canvas -->
+            <!-- 3D Three.js WebGL Canvas -->
             <canvas id="scholarHeroCanvas3D" class="scholar-3d-canvas" aria-label="عرض ثلاثي الأبعاد تفاعلي لخدمات مكتبة سكولار الأكاديمية"></canvas>
+          </div>
+
+          <!-- Accessible Minimalist 3D Stage Dock -->
+          <div class="scholar-stage-dock" id="scholarStageDock" aria-label="التحكم ببطاقات الخدمات ثلاثية الأبعاد">
+            <div class="scholar-stage-nav-group">
+              <button type="button" class="scholar-stage-arrow" id="stagePrevBtn" aria-label="الخدمة السابقة">
+                <svg class="ink-svg ink-svg-xs ink-svg-flip" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+              </button>
+              <div class="scholar-stage-dots" role="tablist" aria-label="اختيار الخدمة">
+                <button type="button" class="scholar-stage-dot" role="tab" aria-selected="false" data-stage-index="0" aria-label="إعداد وتنسيق البحوث والرسائل"></button>
+                <button type="button" class="scholar-stage-dot is-active" role="tab" aria-selected="true" data-stage-index="1" aria-label="جمع وتوثيق المصادر والمراجع"></button>
+                <button type="button" class="scholar-stage-dot" role="tab" aria-selected="false" data-stage-index="2" aria-label="الترجمة الأكاديمية المتخصصة"></button>
+              </div>
+              <button type="button" class="scholar-stage-arrow" id="stageNextBtn" aria-label="الخدمة التالية">
+                <svg class="ink-svg ink-svg-xs ink-svg-flip" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+              </button>
+            </div>
+
+            <a href="#order?service=sources" class="scholar-stage-dispatch-btn" id="stageDispatchBtn">
+              <span id="stageDispatchLabel" data-i18n="stage_request_btn">اطلب هذه الخدمة</span>
+              <svg class="ink-svg ink-svg-xs ink-svg-flip" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+            </a>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ====================================================================
-         CHARTER: ميثاق الأمانة والنزاهة الأكاديمية (ANTI-FRAUD CHARTER)
-         بيان صريح مع حديثين صحيحين بالنهي عن البحوث الجاهزة والغش
+         3. CHARTER: ميثاق الأمانة والنزاهة الأكاديمية
          ==================================================================== -->
     <section class="scholar-charter-section" id="charter" aria-label="ميثاق الأمانة والنزاهة الأكاديمية">
       <div class="ink-editorial-container">
@@ -205,34 +229,43 @@
             </div>
 
             <div class="scholar-charter-declaration">
-              <h3 class="scholar-charter-title" data-i18n="charter_title">
+              <h2 class="scholar-charter-title" data-i18n="charter_title">
                 إعلان براءة الذمة: لا نعمل في البحوث الجاهزة إطلاقاً
-              </h3>
+              </h2>
               <p class="scholar-charter-desc" data-i18n="charter_desc">
                 انطلاقاً من النهي النبوي الصريح وحفاظاً على قدسية العلم وأمانته؛ نؤكد في <strong>مكتبة سكولار الأكاديمية</strong> أننا <strong>لا نعمل في البحوث والرسائل الجاهزة إطلاقاً ولا نبيعها ولا نشتريها</strong>، ولا ننتحل جهد الطالب. إنما ينحصر دورنا في إعداد وتنسيق الأعمال المكتوبة بيد الطالب، جمع وتوثيق المصادر لكافة التخصصات، والترجمة العلمية المتخصصة.
               </p>
+
               <div class="scholar-charter-pillars-grid">
-                <div class="scholar-charter-pillar">
-                  <div class="scholar-pillar-icon" aria-hidden="true">📐</div>
+                <a href="#order?service=master" class="scholar-charter-pillar" data-service-route="master">
+                  <div class="scholar-pillar-icon-wrap" aria-hidden="true">
+                    <svg class="ink-svg" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><line x1="10" y1="9" x2="8" y2="9"/></svg>
+                  </div>
                   <div class="scholar-pillar-info">
-                    <h4 data-i18n="charter_p1_title">إعداد وتنسيق المكتوب</h4>
+                    <h3 data-i18n="charter_p1_title">إعداد وتنسيق المكتوب</h3>
                     <p data-i18n="charter_p1_desc">تنسيق وتدقيق بحوث البكالوريوس ورسائل الماجستير المكتوبة بيد الطالب وضبط الهوامش والفهارس وفق دليل جامعته.</p>
                   </div>
-                </div>
-                <div class="scholar-charter-pillar">
-                  <div class="scholar-pillar-icon" aria-hidden="true">📚</div>
+                </a>
+
+                <a href="#order?service=sources" class="scholar-charter-pillar" data-service-route="sources">
+                  <div class="scholar-pillar-icon-wrap" aria-hidden="true">
+                    <svg class="ink-svg" viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/><path d="M8 7h8"/><path d="M8 11h6"/></svg>
+                  </div>
                   <div class="scholar-pillar-info">
-                    <h4 data-i18n="charter_p2_title">جمع وتوثيق المصادر</h4>
+                    <h3 data-i18n="charter_p2_title">جمع وتوثيق المصادر</h3>
                     <p data-i18n="charter_p2_desc">جمع وتوثيق المصادر والمراجع الرصينة لجميع التخصصات وتوثيقها رسمياً بأنظمة التوثيق العالمية (APA / IEEE).</p>
                   </div>
-                </div>
-                <div class="scholar-charter-pillar">
-                  <div class="scholar-pillar-icon" aria-hidden="true">🌐</div>
+                </a>
+
+                <a href="#order?service=translation" class="scholar-charter-pillar" data-service-route="translation">
+                  <div class="scholar-pillar-icon-wrap" aria-hidden="true">
+                    <svg class="ink-svg" viewBox="0 0 24 24"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
+                  </div>
                   <div class="scholar-pillar-info">
-                    <h4 data-i18n="charter_p3_title">الترجمة الأكاديمية</h4>
+                    <h3 data-i18n="charter_p3_title">الترجمة الأكاديمية</h3>
                     <p data-i18n="charter_p3_desc">ترجمة علمية متخصصة ودقيقة لأي مستند أو بحث أو ملخص علمي مع الحفاظ الصارم على المصطلحات الأكاديمية.</p>
                   </div>
-                </div>
+                </a>
               </div>
             </div>
           </div>
@@ -241,7 +274,7 @@
     </section>
 
     <!-- ====================================================================
-         3. SECTION: خدماتنا الأكاديمية (سلايد انيميشن لا نهائي)
+         4. SECTION: خدماتنا الأكاديمية (MARQUEE + INTERACTIVE PATHWAYS)
          ==================================================================== -->
     <section class="ink-section-about" id="services">
       <div class="ink-editorial-container">
@@ -254,132 +287,175 @@
           </p>
         </header>
 
-        <!-- Infinite Marquee Slider (يبطئ عند اللمس أو مرور الماوس) -->
+        <!-- Interactive Infinite Marquee Slider -->
         <div class="scholar-marquee-wrapper" id="servicesMarquee" role="region" aria-label="شريط خدماتنا الأكاديمية المتحرك">
           <div class="scholar-marquee-track">
-            <!-- 1: تنسيق رسائل الماجستير المكتوبة -->
-            <div class="scholar-marquee-card">
-              <div class="scholar-marquee-icon-wrap" aria-hidden="true">
+            <!-- Primary Interactive Set -->
+            <a href="#order?service=master" class="scholar-marquee-card" data-service-route="master">
+              <span class="scholar-marquee-icon-wrap" aria-hidden="true">
                 <svg class="ink-svg ink-svg-sm" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
-              </div>
-              <div class="scholar-marquee-text" data-i18n="mq_formatting_masters">
+              </span>
+              <span class="scholar-marquee-text" data-i18n="mq_formatting_masters">
                 <span class="scholar-fw-bold">تنسيق</span>
                 <span class="scholar-fw-thin">رسائل الماجستير</span>
-              </div>
+              </span>
               <span class="scholar-marquee-separator" aria-hidden="true"></span>
-            </div>
+            </a>
 
-            <!-- 2: تنسيق بحوث البكالوريوس المكتوبة -->
-            <div class="scholar-marquee-card">
-              <div class="scholar-marquee-icon-wrap" aria-hidden="true">
+            <a href="#order?service=bachelor" class="scholar-marquee-card" data-service-route="bachelor">
+              <span class="scholar-marquee-icon-wrap" aria-hidden="true">
                 <svg class="ink-svg ink-svg-sm" viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/><path d="M6 6h10M6 10h10"/></svg>
-              </div>
-              <div class="scholar-marquee-text" data-i18n="mq_formatting_bachelor">
+              </span>
+              <span class="scholar-marquee-text" data-i18n="mq_formatting_bachelor">
                 <span class="scholar-fw-bold">تنسيق</span>
                 <span class="scholar-fw-thin">بحوث البكالوريوس</span>
-              </div>
+              </span>
               <span class="scholar-marquee-separator" aria-hidden="true"></span>
-            </div>
+            </a>
 
-            <!-- 3: جمع المصادر لجميع التخصصات -->
-            <div class="scholar-marquee-card">
-              <div class="scholar-marquee-icon-wrap" aria-hidden="true">
+            <a href="#order?service=sources" class="scholar-marquee-card" data-service-route="sources">
+              <span class="scholar-marquee-icon-wrap" aria-hidden="true">
                 <svg class="ink-svg ink-svg-sm" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
-              </div>
-              <div class="scholar-marquee-text" data-i18n="mq_sources">
+              </span>
+              <span class="scholar-marquee-text" data-i18n="mq_sources">
                 <span class="scholar-fw-bold">جمع</span>
                 <span class="scholar-fw-thin">المصادر لجميع التخصصات</span>
-              </div>
+              </span>
               <span class="scholar-marquee-separator" aria-hidden="true"></span>
-            </div>
+            </a>
 
-            <!-- 4: ترجمة المستندات والأبحاث العلمية -->
-            <div class="scholar-marquee-card">
-              <div class="scholar-marquee-icon-wrap" aria-hidden="true">
+            <a href="#order?service=translation" class="scholar-marquee-card" data-service-route="translation">
+              <span class="scholar-marquee-icon-wrap" aria-hidden="true">
                 <svg class="ink-svg ink-svg-sm" viewBox="0 0 24 24"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
-              </div>
-              <div class="scholar-marquee-text" data-i18n="mq_translation">
+              </span>
+              <span class="scholar-marquee-text" data-i18n="mq_translation">
                 <span class="scholar-fw-bold">ترجمة</span>
                 <span class="scholar-fw-thin">المستندات والأبحاث العلمية</span>
-              </div>
+              </span>
               <span class="scholar-marquee-separator" aria-hidden="true"></span>
-            </div>
+            </a>
 
-            <!-- 5: تدقيق لغوي وضبط الفهارس -->
-            <div class="scholar-marquee-card">
-              <div class="scholar-marquee-icon-wrap" aria-hidden="true">
+            <a href="#order?service=reports" class="scholar-marquee-card" data-service-route="reports">
+              <span class="scholar-marquee-icon-wrap" aria-hidden="true">
                 <svg class="ink-svg ink-svg-sm" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
-              </div>
-              <div class="scholar-marquee-text" data-i18n="mq_proofreading">
+              </span>
+              <span class="scholar-marquee-text" data-i18n="mq_proofreading">
                 <span class="scholar-fw-bold">تدقيق لغوي</span>
                 <span class="scholar-fw-thin">وضبط الفهارس</span>
-              </div>
+              </span>
               <span class="scholar-marquee-separator" aria-hidden="true"></span>
-            </div>
+            </a>
 
-            <!-- Seamless Loop Duplicate 1 -->
-            <div class="scholar-marquee-card">
-              <div class="scholar-marquee-icon-wrap" aria-hidden="true">
+            <!-- Seamless Loop Duplicate (Hidden from Screen Readers & Tab Order) -->
+            <a href="#order?service=master" class="scholar-marquee-card" data-service-route="master" aria-hidden="true" tabindex="-1">
+              <span class="scholar-marquee-icon-wrap">
                 <svg class="ink-svg ink-svg-sm" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
-              </div>
-              <div class="scholar-marquee-text" data-i18n="mq_formatting_masters">
+              </span>
+              <span class="scholar-marquee-text" data-i18n="mq_formatting_masters">
                 <span class="scholar-fw-bold">تنسيق</span>
                 <span class="scholar-fw-thin">رسائل الماجستير</span>
-              </div>
-              <span class="scholar-marquee-separator" aria-hidden="true"></span>
-            </div>
+              </span>
+              <span class="scholar-marquee-separator"></span>
+            </a>
 
-            <div class="scholar-marquee-card">
-              <div class="scholar-marquee-icon-wrap" aria-hidden="true">
+            <a href="#order?service=bachelor" class="scholar-marquee-card" data-service-route="bachelor" aria-hidden="true" tabindex="-1">
+              <span class="scholar-marquee-icon-wrap">
                 <svg class="ink-svg ink-svg-sm" viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/><path d="M6 6h10M6 10h10"/></svg>
-              </div>
-              <div class="scholar-marquee-text" data-i18n="mq_formatting_bachelor">
+              </span>
+              <span class="scholar-marquee-text" data-i18n="mq_formatting_bachelor">
                 <span class="scholar-fw-bold">تنسيق</span>
                 <span class="scholar-fw-thin">بحوث البكالوريوس</span>
-              </div>
-              <span class="scholar-marquee-separator" aria-hidden="true"></span>
-            </div>
+              </span>
+              <span class="scholar-marquee-separator"></span>
+            </a>
 
-            <div class="scholar-marquee-card">
-              <div class="scholar-marquee-icon-wrap" aria-hidden="true">
+            <a href="#order?service=sources" class="scholar-marquee-card" data-service-route="sources" aria-hidden="true" tabindex="-1">
+              <span class="scholar-marquee-icon-wrap">
                 <svg class="ink-svg ink-svg-sm" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
-              </div>
-              <div class="scholar-marquee-text" data-i18n="mq_sources">
+              </span>
+              <span class="scholar-marquee-text" data-i18n="mq_sources">
                 <span class="scholar-fw-bold">جمع</span>
                 <span class="scholar-fw-thin">المصادر لجميع التخصصات</span>
-              </div>
-              <span class="scholar-marquee-separator" aria-hidden="true"></span>
-            </div>
+              </span>
+              <span class="scholar-marquee-separator"></span>
+            </a>
 
-            <div class="scholar-marquee-card">
-              <div class="scholar-marquee-icon-wrap" aria-hidden="true">
+            <a href="#order?service=translation" class="scholar-marquee-card" data-service-route="translation" aria-hidden="true" tabindex="-1">
+              <span class="scholar-marquee-icon-wrap">
                 <svg class="ink-svg ink-svg-sm" viewBox="0 0 24 24"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
-              </div>
-              <div class="scholar-marquee-text" data-i18n="mq_translation">
+              </span>
+              <span class="scholar-marquee-text" data-i18n="mq_translation">
                 <span class="scholar-fw-bold">ترجمة</span>
                 <span class="scholar-fw-thin">المستندات والأبحاث العلمية</span>
-              </div>
-              <span class="scholar-marquee-separator" aria-hidden="true"></span>
-            </div>
+              </span>
+              <span class="scholar-marquee-separator"></span>
+            </a>
 
-            <div class="scholar-marquee-card">
-              <div class="scholar-marquee-icon-wrap" aria-hidden="true">
+            <a href="#order?service=reports" class="scholar-marquee-card" data-service-route="reports" aria-hidden="true" tabindex="-1">
+              <span class="scholar-marquee-icon-wrap">
                 <svg class="ink-svg ink-svg-sm" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
-              </div>
-              <div class="scholar-marquee-text" data-i18n="mq_proofreading">
+              </span>
+              <span class="scholar-marquee-text" data-i18n="mq_proofreading">
                 <span class="scholar-fw-bold">تدقيق لغوي</span>
                 <span class="scholar-fw-thin">وضبط الفهارس</span>
-              </div>
-              <span class="scholar-marquee-separator" aria-hidden="true"></span>
-            </div>
+              </span>
+              <span class="scholar-marquee-separator"></span>
+            </a>
           </div>
+        </div>
+
+        <!-- Scannable Direct Service Pathways -->
+        <div class="scholar-service-pathways">
+          <article class="scholar-pathway-card scholar-stagger-item">
+            <div class="scholar-pathway-head">
+              <span class="scholar-pathway-num">01</span>
+              <div class="scholar-pathway-icon" aria-hidden="true">
+                <svg class="ink-svg" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              </div>
+            </div>
+            <h3 class="scholar-pathway-title" data-i18n="pw1_title">تنسيق البحوث والرسائل المكتوبة</h3>
+            <p class="scholar-pathway-desc" data-i18n="pw1_desc">ضبط الهوامش، الخطوط المعتمدة، الفهارس الآلية، والجداول لبحوث البكالوريوس ورسائل الماجستير المكتوبة وفق دليل جامعتك بصيغتي Word و PDF.</p>
+            <a href="#order?service=master" class="scholar-pathway-cta" data-service-route="master">
+              <span data-i18n="pw_cta">تجهيز طلب التنسيق</span>
+              <svg class="ink-svg ink-svg-xs ink-svg-flip" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+            </a>
+          </article>
+
+          <article class="scholar-pathway-card scholar-stagger-item">
+            <div class="scholar-pathway-head">
+              <span class="scholar-pathway-num">02</span>
+              <div class="scholar-pathway-icon" aria-hidden="true">
+                <svg class="ink-svg" viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/><path d="M8 7h8"/><path d="M8 11h6"/></svg>
+              </div>
+            </div>
+            <h3 class="scholar-pathway-title" data-i18n="pw2_title">جمع وتوثيق المصادر لجميع التخصصات</h3>
+            <p class="scholar-pathway-desc" data-i18n="pw2_desc">استخراج أحدث الدراسات والأوراق العلمية المحكمة مع روابط DOI المعتمدة وفهرستها بدقة وفق أنظمة APA و IEEE و Harvard.</p>
+            <a href="#order?service=sources" class="scholar-pathway-cta" data-service-route="sources">
+              <span data-i18n="pw2_cta">طلب جمع المصادر</span>
+              <svg class="ink-svg ink-svg-xs ink-svg-flip" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+            </a>
+          </article>
+
+          <article class="scholar-pathway-card scholar-stagger-item">
+            <div class="scholar-pathway-head">
+              <span class="scholar-pathway-num">03</span>
+              <div class="scholar-pathway-icon" aria-hidden="true">
+                <svg class="ink-svg" viewBox="0 0 24 24"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
+              </div>
+            </div>
+            <h3 class="scholar-pathway-title" data-i18n="pw3_title">الترجمة الأكاديمية والتدقيق اللغوي</h3>
+            <p class="scholar-pathway-desc" data-i18n="pw3_desc">ترجمة علمية رصينة للأبحاث والملخصات والمستندات الأكاديمية بعيداً عن الترجمة الحرفية، مع ضبط المصطلحات التخصصية بدقة عالية.</p>
+            <a href="#order?service=translation" class="scholar-pathway-cta" data-service-route="translation">
+              <span data-i18n="pw3_cta">طلب ترجمة علمية</span>
+              <svg class="ink-svg ink-svg-xs ink-svg-flip" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+            </a>
+          </article>
         </div>
       </div>
     </section>
 
     <!-- ====================================================================
-         4. ARCHED ROYAL NAVY SECTION ("ضمانات العمل")
-         3 Executive Architectural Guarantee Cards with Royal Sapphire Glow
+         5. ARCHED ROYAL NAVY SECTION ("ضمانات العمل")
          ==================================================================== -->
     <section class="ink-arch-section" id="features">
       <div class="ink-editorial-container">
@@ -393,9 +469,7 @@
           </p>
         </header>
 
-        <!-- 3 Executive Architectural Guarantee Cards -->
         <div class="scholar-guarantees-grid">
-          <!-- 1: تسليم بسرعة عالية -->
           <div class="scholar-guarantee-card scholar-stagger-item">
             <div class="scholar-guarantee-icon-wrap" aria-hidden="true">
               <svg class="ink-svg ink-svg-lg" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
@@ -404,7 +478,6 @@
             <p class="scholar-guarantee-desc" data-i18n="g1_sub">سرعة في الإنجاز والتسليم</p>
           </div>
 
-          <!-- 2: مراجعة مستمرة -->
           <div class="scholar-guarantee-card scholar-stagger-item">
             <div class="scholar-guarantee-icon-wrap" aria-hidden="true">
               <svg class="ink-svg ink-svg-lg" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg>
@@ -413,47 +486,41 @@
             <p class="scholar-guarantee-desc" data-i18n="g2_sub">تواصل منتظم وتعديلات مستمرة</p>
           </div>
 
-          <!-- 3: دقة عالية -->
           <div class="scholar-guarantee-card scholar-stagger-item">
             <div class="scholar-guarantee-icon-wrap" aria-hidden="true">
               <svg class="ink-svg ink-svg-lg" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
             </div>
-            <h3 class="scholar-guarantee-title" data-i18n="g3_title">دقة عالية</h3>
-            <p class="scholar-guarantee-desc" data-i18n="g3_sub">دقة في الكتابة والاستناد على المصادر والبحوث الموثوقة</p>
+            <h3 class="scholar-guarantee-title" data-i18n="g3_title">دقة وأمانة علمية</h3>
+            <p class="scholar-guarantee-desc" data-i18n="g3_sub">دقة في التنسيق والمراجعة والاستناد على المصادر والبحوث الموثوقة</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ====================================================================
-         5. SECTION: من نحن (ABOUT US) & UNIFIED WORD / PDF DELIVERABLES
+         6. SECTION: من نحن (ABOUT US) & UNIFIED WORD / PDF DELIVERABLES
          ==================================================================== -->
     <section class="scholar-about-section" id="about">
       <div class="ink-editorial-container">
         <div class="scholar-about-grid">
-          
-          <!-- Statement Card with Exact Clean Required Text -->
           <article class="scholar-about-statement-card scholar-reveal-fast">
-            <span class="ink-card-badge ink-card-badge-green" style="margin-bottom: 1rem;" data-i18n="about_badge">من نحن • About Us</span>
-            
-            <h2 class="ink-editorial-title" style="text-align: start; margin-bottom: 1.25rem;">
-              <span class="scholar-fw-bold" data-i18n="about_heading_bold">فريق أكاديمي</span> 
+            <span class="ink-card-badge ink-card-badge-green" data-i18n="about_badge">من نحن • About Us</span>
+
+            <h2 class="ink-editorial-title ink-editorial-title-start">
+              <span class="scholar-fw-bold" data-i18n="about_heading_bold">فريق أكاديمي</span>
               <span class="scholar-fw-thin" data-i18n="about_heading_thin">متخصص ومتكامل</span>
             </h2>
 
             <div class="scholar-about-quote-mark" aria-hidden="true">“</div>
 
-            <!-- The Exact Required Text from User -->
             <p class="scholar-about-exact-text" data-i18n="about_exact_statement">
               نحن فريق مختص في الخدمات الأكاديمية للجامعات والمعاهد؛ نختص في إعداد وتنسيق ومراجعة بحوث البكالوريوس ورسائل الماجستير المكتوبة، جمع وتوثيق المصادر لجميع التخصصات، والترجمة الأكاديمية التخصصية. نحن لا نعمل في البحوث الجاهزة إطلاقاً التزاماً بالأمانة العلمية وقول النبي ﷺ: «مَنْ غَشَّنَا فَلَيْسَ مِنَّا»، وما يميزنا السرعة العالية في التسليم ومتابعة الملاحظات.
             </p>
           </article>
 
-          <!-- Word & PDF Unified Deliverables Showcase -->
           <div class="scholar-docs-showcase-box scholar-reveal-fast">
-            <!-- Word (.docx) Badge -->
             <div class="scholar-doc-badge scholar-doc-badge-word">
-              <div class="scholar-doc-badge-icon">
+              <div class="scholar-doc-badge-icon" aria-hidden="true">
                 <span>W</span>
               </div>
               <div class="scholar-doc-badge-info">
@@ -467,9 +534,8 @@
               </div>
             </div>
 
-            <!-- PDF (.pdf) Badge -->
             <div class="scholar-doc-badge scholar-doc-badge-pdf">
-              <div class="scholar-doc-badge-icon">
+              <div class="scholar-doc-badge-icon" aria-hidden="true">
                 <span>PDF</span>
               </div>
               <div class="scholar-doc-badge-info">
@@ -483,21 +549,19 @@
               </div>
             </div>
 
-            <!-- Unified Delivery Seal -->
             <div class="scholar-doc-seal">
-              <svg class="ink-svg" viewBox="0 0 24 24" style="color: var(--scholar-gold-accent);"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+              <svg class="ink-svg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
               <span data-i18n="docs_seal_text">تسليم بصيغتي Word و PDF معاً في كل عمل أكاديمي لضمان الراحة التامة للمناقشة والمراجعة</span>
             </div>
           </div>
-
         </div>
       </div>
     </section>
 
     <!-- ====================================================================
-         7. DIRECT REFERRAL / ORDER SECTION (تحويل الطلب المباشر)
+         7. DIRECT REFERRAL / ORDER STUDIO (تحويل الطلب المباشر)
          ==================================================================== -->
-    <section class="ink-section-about" id="order" style="background: var(--ink-cream-surface);">
+    <section class="ink-section-about ink-section-surface" id="order">
       <div class="ink-editorial-container">
         <header class="ink-editorial-header">
           <h2 class="ink-editorial-title">
@@ -509,68 +573,84 @@
           </p>
         </header>
 
-        <div class="ink-editorial-order-card" style="max-width: 780px; margin-inline: auto;">
-          <form id="directReferralForm" onsubmit="event.preventDefault();">
-            <div style="display: flex; flex-direction: column; gap: 1.25rem;">
-              
+        <div class="ink-editorial-order-card" id="orderCardContainer">
+          <form id="directReferralForm" novalidate>
+            <div class="scholar-order-form-stack">
+
+              <!-- Progress & Reset Toolbar -->
+              <div class="scholar-order-toolbar">
+                <div class="scholar-order-progress-wrap">
+                  <div class="scholar-order-progress-track" aria-hidden="true">
+                    <div class="scholar-order-progress-fill" id="orderProgressFill"></div>
+                  </div>
+                  <span class="scholar-order-progress-label" id="orderProgressLabel">جاهزية البطاقة: 20%</span>
+                </div>
+
+                <button type="button" class="scholar-order-reset-btn" id="btnResetOrderForm">
+                  <svg class="ink-svg ink-svg-xs" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+                  <span data-i18n="btn_reset_form">إعادة ضبط الحقول</span>
+                </button>
+              </div>
+
               <div class="ink-form-grid-2">
                 <div class="ink-form-group">
-                  <label class="ink-label" data-i18n="label_name">الاسم أو اللقب (اختياري)</label>
-                  <input type="text" id="refStudentName" class="ink-pill-input" placeholder="مثال: علي العراقي">
+                  <label class="ink-label" for="refStudentName" data-i18n="label_name">الاسم أو اللقب (اختياري)</label>
+                  <input type="text" id="refStudentName" name="studentName" autocomplete="name" class="ink-pill-input" placeholder="مثال: علي العراقي">
                 </div>
 
                 <div class="ink-form-group">
-                  <label class="ink-label" data-i18n="label_degree">الخدمة الأكاديمية المطلوبة</label>
-                  <select id="refDegree" class="ink-pill-select">
-                    <option value="إعداد وتنسيق رسائل الماجستير المكتوبة" data-i18n="opt_master">إعداد وتنسيق رسائل الماجستير المكتوبة</option>
-                    <option value="إعداد وتنسيق بحوث البكالوريوس المكتوبة" data-i18n="opt_bachelor">إعداد وتنسيق بحوث البكالوريوس المكتوبة</option>
-                    <option value="جمع المصادر لجميع التخصصات" data-i18n="opt_sources">جمع المصادر لجميع التخصصات</option>
-                    <option value="ترجمة أي مستند أو بحث علمي" data-i18n="opt_translation">ترجمة أي مستند أو بحث علمي</option>
-                    <option value="تدقيق لغوي وتنسيق تقارير" data-i18n="opt_reports">تدقيق لغوي وتنسيق تقارير</option>
-                    <option value="أخرى (استشارة أكاديمية مخصصة)" data-i18n="opt_other">أخرى (استشارة أكاديمية مخصصة)</option>
+                  <label class="ink-label" for="refDegree" data-i18n="label_degree">الخدمة الأكاديمية المطلوبة</label>
+                  <select id="refDegree" name="service" class="ink-pill-select">
+                    <option value="master" data-i18n="opt_master">إعداد وتنسيق رسائل الماجستير المكتوبة</option>
+                    <option value="bachelor" data-i18n="opt_bachelor">إعداد وتنسيق بحوث البكالوريوس المكتوبة</option>
+                    <option value="sources" data-i18n="opt_sources">جمع المصادر لجميع التخصصات</option>
+                    <option value="translation" data-i18n="opt_translation">ترجمة أي مستند أو بحث علمي</option>
+                    <option value="reports" data-i18n="opt_reports">تدقيق لغوي وتنسيق تقارير</option>
+                    <option value="other" data-i18n="opt_other">أخرى (استشارة أكاديمية مخصصة)</option>
                   </select>
-                  <div class="ink-quick-chips-wrap" id="degreeChips">
-                    <span class="ink-chip-label" data-i18n="chip_quick">اختيار سريع:</span>
-                    <button type="button" class="ink-quick-chip is-active" data-degree="إعداد وتنسيق رسائل الماجستير المكتوبة" data-i18n="chip_master">رسائل ماجستير مكتوبة</button>
-                    <button type="button" class="ink-quick-chip" data-degree="إعداد وتنسيق بحوث البكالوريوس المكتوبة" data-i18n="chip_bachelor">بحوث بكالوريوس مكتوبة</button>
-                    <button type="button" class="ink-quick-chip" data-degree="جمع المصادر لجميع التخصصات" data-i18n="chip_sources">جمع المصادر</button>
-                    <button type="button" class="ink-quick-chip" data-degree="ترجمة أي مستند أو بحث علمي" data-i18n="chip_translation">ترجمة علمية</button>
-                    <button type="button" class="ink-quick-chip" data-degree="تدقيق لغوي وتنسيق تقارير" data-i18n="chip_reports">تدقيق وتنسيق</button>
-                    <button type="button" class="ink-quick-chip" data-degree="أخرى (استشارة أكاديمية مخصصة)" data-i18n="chip_other">أخرى</button>
-                  </div>
                 </div>
               </div>
 
-              <div class="ink-form-group">
-                <label class="ink-label" data-i18n="label_univ">الجامعة والكلية</label>
-                <input type="text" id="refUniversity" class="ink-pill-input" placeholder="اكتب اسم جامعتك وكليتك (مثال: جامعة بغداد / كلية الإدارة والاقتصاد)">
+              <div class="ink-quick-chips-wrap" id="degreeChips" role="group" aria-label="اختيار سريع للخدمة">
+                <span class="ink-chip-label" data-i18n="chip_quick">اختيار سريع:</span>
+                <button type="button" class="ink-quick-chip is-active" data-service="master" data-i18n="chip_master">رسائل ماجستير مكتوبة</button>
+                <button type="button" class="ink-quick-chip" data-service="bachelor" data-i18n="chip_bachelor">بحوث بكالوريوس مكتوبة</button>
+                <button type="button" class="ink-quick-chip" data-service="sources" data-i18n="chip_sources">جمع المصادر</button>
+                <button type="button" class="ink-quick-chip" data-service="translation" data-i18n="chip_translation">ترجمة علمية</button>
+                <button type="button" class="ink-quick-chip" data-service="reports" data-i18n="chip_reports">تدقيق وتنسيق</button>
+                <button type="button" class="ink-quick-chip" data-service="other" data-i18n="chip_other">أخرى</button>
               </div>
 
               <div class="ink-form-group">
-                <label class="ink-label" data-i18n="label_topic">عنوان الدراسة أو تفاصيل المستند / فكرة البحث</label>
-                <textarea id="refTopic" class="ink-pill-textarea" placeholder="اكتب هنا عنوان دراستك، فكرة المستند المطلوب تنسيقه، مجال المصادر، أو تفاصيل الترجمة بدقة..."></textarea>
+                <label class="ink-label" for="refUniversity" data-i18n="label_univ">الجامعة والكلية</label>
+                <input type="text" id="refUniversity" name="university" class="ink-pill-input" placeholder="اكتب اسم جامعتك وكليتك (مثال: جامعة بغداد / كلية الإدارة والاقتصاد)">
               </div>
 
               <div class="ink-form-group">
-                <label class="ink-label" data-i18n="label_notes">ملاحظات أو موعد التسليم ونظام التوثيق</label>
-                <input type="text" id="refNotes" class="ink-pill-input" placeholder="مثال: موعد التسليم المطلوب، نظام التوثيق (APA/IEEE)، أو متطلبات خاصة...">
+                <label class="ink-label" for="refTopic" data-i18n="label_topic">عنوان الدراسة أو تفاصيل المستند / فكرة البحث</label>
+                <textarea id="refTopic" name="topic" class="ink-pill-textarea" placeholder="اكتب هنا عنوان دراستك، فكرة المستند المطلوب تنسيقه، مجال المصادر، أو تفاصيل الترجمة بدقة..."></textarea>
               </div>
 
-              <!-- Live Interactive Academic Dispatch Dossier (المعاينة المباشرة الفاخرة) -->
+              <div class="ink-form-group">
+                <label class="ink-label" for="refNotes" data-i18n="label_notes">ملاحظات أو موعد التسليم ونظام التوثيق</label>
+                <input type="text" id="refNotes" name="notes" class="ink-pill-input" placeholder="مثال: موعد التسليم المطلوب، نظام التوثيق (APA/IEEE)، أو متطلبات خاصة...">
+              </div>
+
+              <!-- Live Interactive Academic Dispatch Dossier -->
               <div class="scholar-dispatch-dossier" id="dispatchDossierWrap">
                 <div class="scholar-dossier-header">
                   <div class="scholar-dossier-headline">
                     <div class="scholar-dossier-live-dot" aria-hidden="true"></div>
                     <span class="scholar-dossier-title" data-i18n="preview_title">معاينة مباشرة لبطاقة التحويل الأكاديمي المجهزة للمستشار</span>
-                    <span class="scholar-dossier-ref" id="dossierRefNum">SCH-REF-2026</span>
+                    <span class="scholar-dossier-ref" id="dossierRefNum">SCH-26-REF</span>
                   </div>
-                  <button type="button" id="btnCopyLivePreview" class="scholar-dossier-copy-btn" data-i18n="btn_copy">
-                    <span>📋 نسخ نص الرسالة</span>
+                  <button type="button" id="btnCopyLivePreview" class="scholar-dossier-copy-btn">
+                    <svg class="ink-svg ink-svg-xs" viewBox="0 0 24 24" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+                    <span id="copyBtnLabel" data-i18n="btn_copy">نسخ نص الرسالة</span>
                   </button>
                 </div>
 
                 <div class="scholar-dossier-card">
-                  <!-- 4 Structured Meta Chips -->
                   <div class="scholar-dossier-meta-grid">
                     <div class="scholar-dossier-meta-item">
                       <span class="scholar-dossier-meta-label" data-i18n="meta_service_label">الخدمة المطلوبة</span>
@@ -593,43 +673,40 @@
                     </div>
                   </div>
 
-                  <!-- Topic & Scope Callout -->
                   <div class="scholar-dossier-topic-box">
                     <div class="scholar-dossier-topic-label">
-                      <svg class="ink-svg ink-svg-sm" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                      <svg class="ink-svg ink-svg-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
                       <span data-i18n="meta_topic_label">موضوع أو تفاصيل المستند المطلوب:</span>
                     </div>
                     <p class="scholar-dossier-topic-text" id="dossierValTopic">طلب إعداد وتنسيق / استشارة أكاديمية ومصادر</p>
                   </div>
 
-                  <!-- WhatsApp & Telegram Compiled Payload Block -->
                   <div class="scholar-dossier-payload-wrap">
                     <div class="scholar-dossier-payload-title">
-                      <svg class="ink-svg ink-svg-sm" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+                      <svg class="ink-svg ink-svg-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
                       <span data-i18n="meta_payload_label">نص الإرسال التلقائي المجهز للمحادثة:</span>
                     </div>
-                    <div class="scholar-dossier-payload-code" id="liveMessagePreview">
-                      <!-- Live text dynamically populated -->
-                    </div>
+                    <div class="scholar-dossier-payload-code" id="liveMessagePreview"></div>
                   </div>
                 </div>
               </div>
 
-              <!-- Action Buttons -->
-              <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-top: 1rem;">
-                <button type="button" id="btnSendWhatsapp" class="ink-btn-pill ink-btn-pill-green" style="padding: 1rem 2.5rem; font-size: 1.05rem;">
-                  <svg class="ink-svg" viewBox="0 0 24 24" style="color: #ffffff;"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              <!-- Dispatch Action Buttons -->
+              <div class="scholar-order-actions">
+                <button type="button" id="btnSendWhatsapp" class="ink-btn-pill ink-btn-pill-wa ink-btn-pill-lg">
+                  <svg class="ink-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
                   <span data-i18n="btn_send_wa">تحويل مباشر عبر WhatsApp</span>
                 </button>
 
-                <button type="button" id="btnSendTelegram" class="ink-btn-pill ink-btn-pill-outline" style="padding: 1rem 2.2rem; font-size: 1.05rem;">
-                  <svg class="ink-svg" viewBox="0 0 24 24" style="color: #229ED9;"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                <button type="button" id="btnSendTelegram" class="ink-btn-pill ink-btn-pill-outline ink-btn-pill-lg">
+                  <svg class="ink-svg" viewBox="0 0 24 24" style="color: #229ED9;" aria-hidden="true"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>
                   <span data-i18n="btn_send_tg">تحويل عبر Telegram (@MarwanAIDev)</span>
                 </button>
               </div>
 
-              <p style="text-align: center; font-size: 0.8rem; color: var(--ink-text-muted); margin-top: 0.5rem;">
-                <span data-i18n="order_notice">🔒 سيتم فتح المحادثة مباشرة مع مستشارك الأكاديمي مع رسالة منظمة بالبيانات أعلاه لمتابعة العمل فوراً.</span>
+              <p class="scholar-order-notice">
+                <svg class="ink-svg ink-svg-xs" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                <span data-i18n="order_notice">سيتم فتح المحادثة مباشرة مع مستشارك الأكاديمي مع رسالة منظمة بالبيانات أعلاه لمتابعة العمل فوراً.</span>
               </p>
             </div>
           </form>
@@ -638,12 +715,12 @@
     </section>
 
     <!-- ====================================================================
-         8. FAQ & ACADEMIC INQUIRIES (الأسئلة الشائعة حول بحوث العراق)
+         8. FAQ & ACADEMIC INQUIRIES (CSS GRID AUTO-HEIGHT + DEEP-LINKABLE)
          ==================================================================== -->
     <section class="ink-section-faq" id="faq">
       <div class="ink-editorial-container">
         <header class="ink-editorial-header">
-          <span class="ink-card-badge ink-card-badge-green" style="margin-bottom: 0.6rem;" data-i18n="faq_badge">إجابات شافية ووضوح أكاديمي</span>
+          <span class="ink-card-badge ink-card-badge-green" data-i18n="faq_badge">إجابات شافية ووضوح أكاديمي</span>
           <h2 class="ink-editorial-title">
             <span class="scholar-fw-thin" data-i18n="faq_title_thin">الأسئلة</span>
             <span class="scholar-fw-bold" data-i18n="faq_title_bold">الشائعة</span>
@@ -655,57 +732,77 @@
 
         <div class="ink-faq-accordion" id="faqAccordion">
           <!-- Item 1 -->
-          <div class="ink-faq-item is-open">
-            <button type="button" class="ink-faq-question" aria-expanded="true">
+          <div class="ink-faq-item is-open" id="faq-item-1" data-faq-index="1">
+            <button type="button" class="ink-faq-question" aria-expanded="true" aria-controls="faq-panel-1">
               <span data-i18n="faq_q1">هل تعملون في بيع أو إعداد البحوث والرسائل الجاهزة؟</span>
-              <span class="ink-faq-icon"><svg class="ink-svg ink-svg-sm" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
+              <span class="ink-faq-icon" aria-hidden="true"><svg class="ink-svg ink-svg-sm" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
             </button>
-            <div class="ink-faq-answer" data-i18n="faq_a1">
-              لا نعمل في البحوث الجاهزة نهائياً ولا نبيعها ولا نشتريها، التزاماً بأمانة البحث العلمي وامتثالاً للنهي النبوي الشريف: «المُتَشَبِّعُ بِمَا لَمْ يُعْطَ كَلَابِسِ ثَوْبَيْ زُورٍ» و«مَنْ غَشَّنَا فَلَيْسَ مِنَّا». يقتصر دورنا على الإعداد والتنسيق الشكلي لأعمال الطالب المكتوبة، جمع وتوثيق المصادر لكافة التخصصات، والترجمة العلمية المتخصصة.
+            <div class="ink-faq-answer-panel" id="faq-panel-1">
+              <div class="ink-faq-answer">
+                <div class="ink-faq-answer-inner" data-i18n="faq_a1">
+                  لا نعمل في البحوث الجاهزة نهائياً ولا نبيعها ولا نشتريها، التزاماً بأمانة البحث العلمي وامتثالاً للنهي النبوي الشريف: «المُتَشَبِّعُ بِمَا لَمْ يُعْطَ كَلَابِسِ ثَوْبَيْ زُورٍ» و«مَنْ غَشَّنَا فَلَيْسَ مِنَّا». يقتصر دورنا على الإعداد والتنسيق الشكلي لأعمال الطالب المكتوبة، جمع وتوثيق المصادر لكافة التخصصات، والترجمة العلمية المتخصصة.
+                </div>
+              </div>
             </div>
           </div>
 
           <!-- Item 2 -->
-          <div class="ink-faq-item">
-            <button type="button" class="ink-faq-question" aria-expanded="false">
+          <div class="ink-faq-item" id="faq-item-2" data-faq-index="2">
+            <button type="button" class="ink-faq-question" aria-expanded="false" aria-controls="faq-panel-2">
               <span data-i18n="faq_q2">هل تلتزمون بدليل كتابة الرسائل والأطاريح المعتمد في كليتي وجامعتي؟</span>
-              <span class="ink-faq-icon"><svg class="ink-svg ink-svg-sm" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
+              <span class="ink-faq-icon" aria-hidden="true"><svg class="ink-svg ink-svg-sm" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
             </button>
-            <div class="ink-faq-answer" data-i18n="faq_a2">
-              نعم، التزاماً تاماً. نطبق هوامش الصفحات، قياسات الخطوط المعتمدة، ترقيم الأبواب والفصول، وأنظمة التوثيق الرسمية بدقة مطابقة لدليل جامعتك وكليتك دون أي خلل شكلي.
+            <div class="ink-faq-answer-panel" id="faq-panel-2">
+              <div class="ink-faq-answer">
+                <div class="ink-faq-answer-inner" data-i18n="faq_a2">
+                  نعم، التزاماً تاماً. نطبق هوامش الصفحات، قياسات الخطوط المعتمدة، ترقيم الأبواب والفصول، وأنظمة التوثيق الرسمية بدقة مطابقة لدليل جامعتك وكليتك دون أي خلل شكلي.
+                </div>
+              </div>
             </div>
           </div>
 
           <!-- Item 3 -->
-          <div class="ink-faq-item">
-            <button type="button" class="ink-faq-question" aria-expanded="false">
+          <div class="ink-faq-item" id="faq-item-3" data-faq-index="3">
+            <button type="button" class="ink-faq-question" aria-expanded="false" aria-controls="faq-panel-3">
               <span data-i18n="faq_q3">هل تشمل الخدمة مراجعة وتعديلات مستمرة بعد التسليم؟</span>
-              <span class="ink-faq-icon"><svg class="ink-svg ink-svg-sm" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
+              <span class="ink-faq-icon" aria-hidden="true"><svg class="ink-svg ink-svg-sm" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
             </button>
-            <div class="ink-faq-answer" data-i18n="faq_a3">
-              نعم بالتأكيد، نقدم مراجعة وتعديلات مستمرة على العمل حتى بعد تسليمه لتطبيق كافة توجيهات الأستاذ المشرف وملاحظات القسم دون أي تأخير أو تعقيد.
+            <div class="ink-faq-answer-panel" id="faq-panel-3">
+              <div class="ink-faq-answer">
+                <div class="ink-faq-answer-inner" data-i18n="faq_a3">
+                  نعم بالتأكيد، نقدم مراجعة وتعديلات مستمرة على العمل حتى بعد تسليمه لتطبيق كافة توجيهات الأستاذ المشرف وملاحظات القسم دون أي تأخير أو تعقيد.
+                </div>
+              </div>
             </div>
           </div>
 
           <!-- Item 4 -->
-          <div class="ink-faq-item">
-            <button type="button" class="ink-faq-question" aria-expanded="false">
+          <div class="ink-faq-item" id="faq-item-4" data-faq-index="4">
+            <button type="button" class="ink-faq-question" aria-expanded="false" aria-controls="faq-panel-4">
               <span data-i18n="faq_q4">ما هي نوعية الخدمات الأكاديمية المتاحة لديكم؟</span>
-              <span class="ink-faq-icon"><svg class="ink-svg ink-svg-sm" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
+              <span class="ink-faq-icon" aria-hidden="true"><svg class="ink-svg ink-svg-sm" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
             </button>
-            <div class="ink-faq-answer" data-i18n="faq_a4">
-              نوفر إعداد وتنسيق رسائل الماجستير وبحوث البكالوريوس المكتوبة وفق دليل جامعتك، جمع وتوثيق المصادر والمراجع لكافة التخصصات بنظم التوثيق العالمية (APA / IEEE)، والترجمة الأكاديمية التخصصية للمستندات والأوراق العلمية، بالإضافة إلى التدقيق اللغوي وضبط الهوامش والفهارس.
+            <div class="ink-faq-answer-panel" id="faq-panel-4">
+              <div class="ink-faq-answer">
+                <div class="ink-faq-answer-inner" data-i18n="faq_a4">
+                  نوفر إعداد وتنسيق رسائل الماجستير وبحوث البكالوريوس المكتوبة وفق دليل جامعتك، جمع وتوثيق المصادر والمراجع لكافة التخصصات بنظم التوثيق العالمية (APA / IEEE)، والترجمة الأكاديمية التخصصية للمستندات والأوراق العلمية، بالإضافة إلى التدقيق اللغوي وضبط الهوامش والفهارس.
+                </div>
+              </div>
             </div>
           </div>
 
           <!-- Item 5 -->
-          <div class="ink-faq-item">
-            <button type="button" class="ink-faq-question" aria-expanded="false">
+          <div class="ink-faq-item" id="faq-item-5" data-faq-index="5">
+            <button type="button" class="ink-faq-question" aria-expanded="false" aria-controls="faq-panel-5">
               <span data-i18n="faq_q5">كيف يتم التواصل والتعامل المالي في العراق؟</span>
-              <span class="ink-faq-icon"><svg class="ink-svg ink-svg-sm" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
+              <span class="ink-faq-icon" aria-hidden="true"><svg class="ink-svg ink-svg-sm" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
             </button>
-            <div class="ink-faq-answer" data-i18n="faq_a5">
-              التواصل فوري ومباشر عبر تليغرام (@MarwanAIDev) أو عبر WhatsApp. والتعاملات المالية متوفرة بأقساط مرحلية ميسرة عبر المحافظ الإلكترونية أو الحوالات المحلية، بما يلائم جميع الطلبة والباحثين في كافة المحافظات العراقية.
+            <div class="ink-faq-answer-panel" id="faq-panel-5">
+              <div class="ink-faq-answer">
+                <div class="ink-faq-answer-inner" data-i18n="faq_a5">
+                  التواصل فوري ومباشر عبر تليغرام (@MarwanAIDev) أو عبر WhatsApp. والتعاملات المالية متوفرة بأقساط مرحلية ميسرة عبر المحافظ الإلكترونية أو الحوالات المحلية، بما يلائم جميع الطلبة والباحثين في كافة المحافظات العراقية.
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -718,34 +815,34 @@
        ==================================================================== -->
   <footer class="ink-editorial-footer">
     <div class="ink-editorial-container">
-      <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 2rem; margin-bottom: 3rem; padding-bottom: 2.5rem; border-bottom: 1px solid rgba(253, 251, 247, 0.15);">
+      <div class="ink-footer-top">
         <div class="ink-footer-brand-box">
           <div class="ink-footer-logo-wrap">
-            <img src="logo-ar.png" alt="Scholar Logo" class="ink-footer-logo-img" id="mainFooterLogo">
+            <img src="logo-ar.png" alt="شعار مكتبة سكولار" width="988" height="650" loading="lazy" decoding="async" class="ink-footer-logo-img" id="mainFooterLogo">
           </div>
           <div class="ink-footer-brand-text-wrap">
             <div class="ink-footer-brand-title">
               <span class="scholar-fw-thin" data-i18n="footer_brand_title_thin">مكتبة سكولار</span>
               <span class="scholar-fw-bold" data-i18n="footer_brand_title_bold">الأكاديمية</span>
             </div>
-            <div class="ink-footer-brand-sub" data-i18n="footer_brand_sub">Scholar Library • دعم بحوث التخرج والدراسات العليا في العراق</div>
+            <div class="ink-footer-brand-sub" data-i18n="footer_brand_sub">Scholar Academic Library • دعم بحوث التخرج والدراسات العليا في العراق</div>
           </div>
         </div>
 
-        <div style="display: flex; gap: 0.85rem; flex-wrap: wrap;">
-          <a href="https://t.me/MarwanAIDev" target="_blank" rel="noopener" class="ink-btn-pill ink-btn-pill-white" style="color: #229ED9;">
-            <svg class="ink-svg" viewBox="0 0 24 24" style="color: #229ED9;"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+        <div class="ink-footer-actions">
+          <a href="https://t.me/MarwanAIDev" target="_blank" rel="noopener noreferrer" class="ink-btn-pill ink-btn-pill-white ink-btn-pill-tg">
+            <svg class="ink-svg" viewBox="0 0 24 24" style="color: #229ED9;" aria-hidden="true"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>
             <span data-i18n="footer_tg">تليغرام: @MarwanAIDev</span>
           </a>
 
-          <a href="https://api.whatsapp.com/send?phone=9647500000000" target="_blank" rel="noopener" class="ink-btn-pill ink-btn-pill-white">
-            <svg class="ink-svg" viewBox="0 0 24 24" style="color: #25D366;"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9H3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          <a href="https://api.whatsapp.com/send?phone=9647500000000" target="_blank" rel="noopener noreferrer" class="ink-btn-pill ink-btn-pill-white">
+            <svg class="ink-svg" viewBox="0 0 24 24" style="color: #25D366;" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
             <span data-i18n="footer_wa">تواصل واتساب</span>
           </a>
         </div>
       </div>
 
-      <div style="display: flex; align-items: center; justify-content: space-between; font-size: 0.85rem; color: rgba(253, 251, 247, 0.6); flex-wrap: wrap; gap: 1rem;">
+      <div class="ink-footer-bottom">
         <div data-i18n="footer_rights">© 2026 مكتبة سكولار الأكاديمية (Scholar Academic Library). جميع الحقوق محفوظة لطلبة وباحثي الجامعات العراقية.</div>
         <div data-i18n="footer_compliance">التزام كامل بضوابط وتعليمات وزارة التعليم العالي والبحث العلمي</div>
       </div>
@@ -756,39 +853,19 @@
        FLOATING QUICK ACTION BAR
        ==================================================================== -->
   <aside class="ink-floating-quick-bar" id="floatingQuickBar" aria-label="أزرار التواصل السريع">
-    <a href="https://t.me/MarwanAIDev" target="_blank" rel="noopener" class="ink-float-btn ink-float-telegram" id="floatBtnTelegram" title="محادثة تليغرام @MarwanAIDev" aria-label="تليغرام">
-      <svg class="ink-svg ink-svg-sm" viewBox="0 0 24 24" style="color: #ffffff;"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+    <a href="https://t.me/MarwanAIDev" target="_blank" rel="noopener noreferrer" class="ink-float-btn ink-float-telegram" id="floatBtnTelegram" title="محادثة تليغرام @MarwanAIDev" aria-label="تليغرام">
+      <svg class="ink-svg ink-svg-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>
     </a>
-    <a href="https://api.whatsapp.com/send?phone=9647500000000" target="_blank" rel="noopener" class="ink-float-btn ink-float-whatsapp" id="floatBtnWhatsapp" title="محادثة واتساب" aria-label="واتساب">
-      <svg class="ink-svg ink-svg-sm" viewBox="0 0 24 24" style="color: #ffffff;"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+    <a href="https://api.whatsapp.com/send?phone=9647500000000" target="_blank" rel="noopener noreferrer" class="ink-float-btn ink-float-whatsapp" id="floatBtnWhatsapp" title="محادثة واتساب" aria-label="واتساب">
+      <svg class="ink-svg ink-svg-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
     </a>
     <button type="button" class="ink-float-btn ink-float-top" id="btnScrollTop" title="العودة لأعلى الصفحة" aria-label="أعلى الصفحة">
-      <svg class="ink-svg ink-svg-sm" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></svg>
+      <svg class="ink-svg ink-svg-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
     </button>
   </aside>
 
-  <!-- ====================================================================
-       MODAL INSPECTOR
-       ==================================================================== -->
-  <div class="ink-modal-backdrop" id="inkModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="inkModalTitle">
-    <div class="ink-modal-dialog">
-      <div class="ink-modal-header">
-        <div>
-          <span class="ink-card-badge ink-card-badge-green" style="margin-bottom: 0.5rem;" data-i18n="modal_badge">معاينة نموذج من دراساتنا</span>
-          <h3 id="inkModalTitle" style="font-family: var(--ink-font-editorial-heading); font-size: 1.25rem; color: var(--ink-text-charcoal); line-height: 1.4;" data-i18n="modal_default_title">
-            عنوان البحث
-          </h3>
-        </div>
-        <button type="button" class="ink-modal-close-btn" id="inkModalClose" aria-label="إغلاق النافذة">
-          <svg class="ink-svg ink-svg-sm" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-        </button>
-      </div>
-
-      <div class="ink-modal-body" id="inkModalBody">
-        <!-- Populated dynamically -->
-      </div>
-    </div>
-  </div>
+  <!-- Subtle Live Feedback Toast -->
+  <div class="scholar-toast" id="scholarToast" role="status" aria-live="polite"></div>
 
 </body>
 </html>
